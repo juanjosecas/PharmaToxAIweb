@@ -5,6 +5,7 @@
     - QSAR/QSPR and predictive toxicology
     - ADMET, PBPK and barrier prediction
     - Molecular modeling and applicability-domain analysis
+    - Model interpretability and prediction explanations
 
 - number: "02"
   title: Human in vitro models
