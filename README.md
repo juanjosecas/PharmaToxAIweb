@@ -26,6 +26,7 @@ See [`CONTENT_GUIDE.md`](CONTENT_GUIDE.md) and [`MANUAL_INTERNO.md`](MANUAL_INTE
 - `_includes/` — reusable header, footer, logo and team cards
 - `publications.html` — generated publication index
 - `whitepapers.html` — generated white-paper index
+- `deliverables.html` — interactive example report and its report-specific styles
 - `styles.css` — original visual system
 - `jekyll.css` — Jekyll/content-page extensions
 - `script.js` — navigation and reveal interactions
